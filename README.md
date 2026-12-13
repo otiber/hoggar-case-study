@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hoggar: from the models to running code (TD 7, Additional, three sessions)
 
 Java 17 or later, JUnit 5. One folder per session; each one is a complete Maven project.
@@ -33,3 +34,6 @@ instead of the session folder: copy the new given files (listed on the sheet) in
 One commit per exercise at least, with a message that names it, for example
 `CR-2: quota limits per project kind as data (QuotaTable)`. Do not commit `target/`, `.idea/`
 or `*.iml` (see `.gitignore`).
+=======
+# Hoggar-case-study
+>>>>>>> 907c2b11759e7d64c7fad8383e992efc1a528e0c
