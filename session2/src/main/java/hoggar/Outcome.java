@@ -1,0 +1,3 @@
+package hoggar;
+
+public enum Outcome { CONFIRMED, PENDING_APPROVAL, REFUSED_BY_SCHEDULER, NO_FREE_GPUS, NOT_A_MEMBER }
