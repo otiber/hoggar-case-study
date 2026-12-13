@@ -28,12 +28,3 @@ instead of the session folder: copy the new given files (listed on the sheet) in
   `decisions.md`.
 - **Yours**: the code, the tests of each change request (one test per acceptance criterion at
   least), and `decisions.md`.
-
-## Git
-
-One commit per exercise at least, with a message that names it, for example
-`CR-2: quota limits per project kind as data (QuotaTable)`. Do not commit `target/`, `.idea/`
-or `*.iml` (see `.gitignore`).
-=======
-# Hoggar-case-study
->>>>>>> 907c2b11759e7d64c7fad8383e992efc1a528e0c
