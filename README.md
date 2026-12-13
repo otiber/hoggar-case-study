@@ -1,1 +1,1 @@
-# hoggar-case-study
+# Hoggar-case-study
