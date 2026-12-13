@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-# Hoggar: from the models to running code (TD 7, Additional, three sessions)
+
+# Hoggar: from the models to running code (TD 7, In three sessions)
 
 Java 17 or later, JUnit 5. One folder per session; each one is a complete Maven project.
 
